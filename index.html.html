@@ -1,0 +1,106 @@
+<!doctype html>
+<html lang="th">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<title>OPMET Internal Audit Question Bank 50 ข้อ</title>
+<style>
+  :root{--bg:#f7f7fb;--card:#fff;--ink:#1f2937;--muted:#6b7280;--line:#e5e7eb;--accent:#2563eb;--soft:#eff6ff;--danger:#b91c1c;--ok:#047857;}
+  *{box-sizing:border-box} body{margin:0;font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Tahoma,sans-serif;background:var(--bg);color:var(--ink);line-height:1.65}
+  header{background:linear-gradient(135deg,#1e3a8a,#2563eb);color:#fff;padding:28px 18px 22px} .wrap{max-width:1050px;margin:auto}
+  h1{margin:0;font-size:clamp(24px,4vw,40px);line-height:1.2} .sub{opacity:.92;margin-top:8px;font-size:16px}
+  .toolbar{position:sticky;top:0;background:rgba(247,247,251,.96);backdrop-filter:blur(6px);z-index:10;border-bottom:1px solid var(--line);padding:12px 18px}
+  .toolbar .wrap{display:flex;gap:10px;flex-wrap:wrap;align-items:center} input,select,button{font:inherit;border:1px solid var(--line);border-radius:10px;padding:9px 12px;background:#fff;color:var(--ink)} input{min-width:260px;flex:1} button{cursor:pointer} button.primary{background:var(--accent);color:#fff;border-color:var(--accent)}
+  main{padding:22px 18px 60px}.note{background:#fff;border:1px solid var(--line);border-radius:14px;padding:16px 18px;margin-bottom:18px}.note b{color:#111827}
+  .stats{display:flex;gap:12px;flex-wrap:wrap;margin:0 0 18px}.pill{background:#fff;border:1px solid var(--line);border-radius:999px;padding:7px 12px;color:var(--muted)}
+  .qcard{background:var(--card);border:1px solid var(--line);border-radius:16px;margin:14px 0;box-shadow:0 2px 8px rgba(0,0,0,.035);overflow:hidden}.qhead{padding:16px 18px;display:grid;grid-template-columns:auto 1fr auto;gap:12px;align-items:start}.num{font-weight:800;color:var(--accent)}.tag{font-size:12px;color:#1e40af;background:var(--soft);padding:3px 9px;border-radius:999px;white-space:nowrap}.qtext{font-weight:750;font-size:17px}.meta{color:var(--muted);font-size:13px;margin-top:4px}.answer{border-top:1px solid var(--line);padding:0 18px 16px;display:none}.qcard.open .answer{display:block}.ansbox{background:#f9fafb;border-left:4px solid var(--accent);padding:12px 14px;border-radius:8px;margin-top:12px}.evidence{background:#fff7ed;border-left:4px solid #ea580c;padding:12px 14px;border-radius:8px;margin-top:12px}.risk{color:var(--danger);font-weight:700}.good{color:var(--ok);font-weight:700}.small{font-size:13px;color:var(--muted)} ul{margin:8px 0 0 20px} .toggle{font-size:13px;color:var(--accent);background:#fff;border:1px solid #bfdbfe}.hide{display:none!important}
+  @media print{.toolbar{display:none} body{background:#fff}.qcard{break-inside:avoid;box-shadow:none}.answer{display:block!important} header{background:#fff;color:#000;border-bottom:2px solid #000}.tag{border:1px solid #000;color:#000;background:#fff}}
+</style>
+</head>
+<body>
+<header><div class="wrap"><h1>OPMET Internal Audit Question Bank 50 ข้อ</h1><div class="sub">QP-AF.AN-WI-01 บริการข่าวอากาศการบิน — ใช้ซ้อมตอบ Internal Audit แบบถามจริง / เปิดหลักฐานจริง</div></div></header>
+<div class="toolbar"><div class="wrap"><input id="search" placeholder="ค้นหา เช่น Reject, Monitoring, Change, KPI, RQM"/><select id="cat"><option value="all">ทุกหมวด</option></select><button class="primary" onclick="openAll()">เปิดคำตอบทั้งหมด</button><button onclick="closeAll()">ปิดคำตอบ</button><button onclick="window.print()">พิมพ์ / Save PDF</button></div></div>
+<main><div class="wrap">
+<div class="note"><b>วิธีใช้:</b> ซ้อมตอบด้วยโครงสร้าง <b>ตอบสั้น → อ้างข้อกำหนด → เปิดหลักฐาน</b>. เวลาถูกถามจริง อย่าตอบยาวก่อน ให้ตอบตามหน้าที่ของตำแหน่งตัวเอง แล้วค่อยชี้หลักฐานในระบบหรือฟอร์ม.</div>
+<div class="stats"><span class="pill">50 ข้อ</span><span class="pill">มีคำตอบตัวอย่าง</span><span class="pill">มีหลักฐานที่ควรเปิด</span><span class="pill">เน้น ISO 9001 + OPMET Operation</span></div>
+<div id="list"></div>
+</div></main>
+<script>
+const data = [
+{c:'ภาพรวมกระบวนการ', q:'วัตถุประสงค์หลักของ QP-AF.AN-WI-01 คืออะไร?', a:'กำหนดวิธีจัดการ ควบคุม ติดตาม รวบรวม เผยแพร่ และแลกเปลี่ยนข้อมูลข่าวอากาศการบิน รวมถึงใช้เป็นแนวทางควบคุมความเสี่ยง ให้บริการต่อเนื่อง 24 ชั่วโมง และให้ผู้ปฏิบัติงานทำงานตามมาตรฐานเดียวกัน', ev:'เปิดหน้า Purpose / Objectives ของ QP และอธิบายว่าเกี่ยวกับคุณภาพบริการ OPMET โดยตรง'},
+{c:'ภาพรวมกระบวนการ', q:'Scope ของบริการข่าวอากาศการบินครอบคลุมอะไรบ้าง?', a:'ครอบคลุมบทบาท Bangkok Regional OPMET Centre (ROC) และ Bangkok Regional OPMET Data Bank (RODB) ในการรวบรวม ควบคุมคุณภาพ เผยแพร่ และแลกเปลี่ยน OPMET กับ Asia/Pacific, Middle East และ Africa', ev:'เปิดข้อ Scope และอธิบายพื้นที่รับผิดชอบ Bangkok ROC / RODB'},
+{c:'ภาพรวมกระบวนการ', q:'ผู้ใช้บริการหรือผู้มีส่วนได้ส่วนเสียหลักของกระบวนการนี้คือใคร?', a:'ผู้ปฏิบัติการบิน หน่วย ATS หน่วย SAR หน่วย AIS รวมถึง NOC, ROC, IROG, Data Originator และหน่วยงานที่ร้องขอข่าวอากาศ', ev:'เปิดข้อ Scope และช่องทางการสื่อสารกับผู้มีส่วนได้ส่วนเสีย'},
+{c:'ภาพรวมกระบวนการ', q:'OPMET หมายถึงอะไร และใช้เพื่ออะไร?', a:'OPMET คือ Operational Meteorological Information เป็นข้อมูลข่าวอากาศการบินเพื่อการปฏิบัติงาน ใช้สนับสนุนความปลอดภัยและการดำเนินงานด้านการบิน', ev:'เปิดข้อ Definitions'},
+{c:'ภาพรวมกระบวนการ', q:'AEROTHAI IWXXM OPMET System ทำหน้าที่อะไร?', a:'เป็นระบบประมวลผลข้อมูลข่าวอากาศการบิน ใช้รวบรวม จัดเก็บ แจกจ่าย และแลกเปลี่ยนข่าวทั้งรูปแบบ TAC และ IWXXM', ev:'เปิดข้อ Definitions ของระบบ และหน้าจอระบบจริงถ้าผู้ตรวจขอดู'},
+
+{c:'หน้าที่รับผิดชอบ', q:'OPMET Operation Manager รับผิดชอบอะไรบ้าง?', a:'บริหารจัดการ วางระบบงาน ตรวจติดตาม วิเคราะห์ ประเมินผล รายงาน ทบทวน ปรับปรุงระบบงาน ควบคุม ROBEX Management และบริหาร Change Management', ev:'เปิดข้อ Responsibilities 4.2'},
+{c:'หน้าที่รับผิดชอบ', q:'OPMET Watch Supervisor รับผิดชอบอะไรในกะ?', a:'กำกับดูแลงานประจำกะ ควบคุม ROBEX Management ให้คำปรึกษา Operator ตรวจสอบระบบ ประสานวิศวกร และประสานคู่สถานีหรือหน่วยพยากรณ์', ev:'เปิดข้อ Responsibilities 4.3 และ Daily/Event Log ของกะ'},
+{c:'หน้าที่รับผิดชอบ', q:'OPMET Operator รับผิดชอบอะไรบ้าง?', a:'รับทราบคำสั่งปฏิบัติงาน ติดต่อประสานงาน ตรวจสอบข่าวเข้า-ออก แก้ข่าวที่ระบบ Reject บันทึกเหตุการณ์ และ Monitor ข้อมูลข่าวอากาศทุกคาบเวลา', ev:'เปิดข้อ Responsibilities 4.4 และหลักฐานการ Monitor / Reject / Event Log'},
+{c:'หน้าที่รับผิดชอบ', q:'ถ้าพบปัญหาระบบ ใครต้องประสานวิศวกร?', a:'Operator และ Watch Supervisor สามารถประสานวิศวกรผู้ดูแลระบบได้ โดย Watch Supervisor มีหน้าที่ควบคุมและติดตามการแก้ไขภาพรวมของกะ', ev:'เปิดข้อ 4.3.6 และ 4.4.2 พร้อมบันทึกการประสานงาน'},
+{c:'หน้าที่รับผิดชอบ', q:'ใครเป็นผู้ควบคุมความถูกต้องของการ Setup หรือการผลิต Bulletin?', a:'OPMET Watch Supervisor เป็นผู้ควบคุมและตรวจสอบความถูกต้อง ขณะที่ Operator เป็นผู้ดำเนินการ Setup หรือปฏิบัติงานตามขั้นตอน', ev:'เปิดข้อ 5.6 และ 5.7 ที่ระบุ Operator ดำเนินการภายใต้การควบคุมของ Watch Supervisor'},
+
+{c:'ข้อกำหนดบริการ', q:'บริการ OPMET มีประเภทบริการอะไรบ้าง?', a:'รวบรวมและแจกจ่ายข่าวในพื้นที่รับผิดชอบ แลกเปลี่ยนข่าวภายใน Asia/Pacific แลกเปลี่ยนระหว่าง Asia/Pacific กับ Middle East และ Africa รวมถึงบริการ Request/Reply RQM & RQX', ev:'เปิดข้อ 5.2.1'},
+{c:'ข้อกำหนดบริการ', q:'ชนิดข่าวอากาศการบินที่ให้บริการมีอะไรบ้าง?', a:'METAR/SPECI, TAF/TAF AMD, AIREP, SIGMET (VA/TC/Other), VAA, TCA และ Space Weather', ev:'เปิดข้อ 5.2.2 และตาราง Data Type'},
+{c:'ข้อกำหนดบริการ', q:'รูปแบบ Message Format ที่ให้บริการมีอะไรบ้าง?', a:'TAC ผ่าน AFTN หรือ AMHS และ IWXXM ผ่าน AMHS', ev:'เปิดข้อ 5.2.3'},
+{c:'ข้อกำหนดบริการ', q:'ช่องทางสื่อสารกับผู้มีส่วนได้ส่วนเสียมีอะไรบ้าง?', a:'AFTN/AMHS, Email, โทรศัพท์, Line ตามข้อตกลงบางกรณี, แบบประเมินความพึงพอใจ และช่องทางร้องเรียนของ บวท.', ev:'เปิดตาราง Requirement for Services ข้อ 5.3'},
+{c:'ข้อกำหนดบริการ', q:'ถ้าผู้มีส่วนได้ส่วนเสียขอเปลี่ยนแปลงความต้องการ ต้องบันทึกที่ไหน?', a:'บันทึกในแบบฟอร์มการเปลี่ยนแปลงความต้องการของผู้มีส่วนได้ส่วนเสีย FM-AF.AN-WI-06', ev:'เปิดข้อ 5.3 และ FM-AF.AN-WI-06'},
+
+{c:'Quality Control', q:'หลักการสำคัญที่สุดในการแก้ข่าว OPMET คืออะไร?', a:'ห้ามเปลี่ยนแปลงสาระของข่าวอากาศการบิน หรือ Content of Meteorological Data ยกเว้นส่วน WMO Line / Heading ตามที่กำหนด', ev:'เปิดข้อ Quality OPMET Procedure ใน METAR/TAF และย้ำกับ Auditor ว่าเนื้อหาต้องให้ผู้ออกข่าวแก้'},
+{c:'Quality Control', q:'Reject คืออะไร?', a:'ข้อมูลที่ผิดมาตรฐานตาม ROBEX Handbook หรือระบบไม่สามารถดำเนินการต่อได้ ต้องให้เจ้าหน้าที่ตรวจสอบและดำเนินการแก้ไข/ติดตาม', ev:'เปิด Definition ของ Reject และ Reject Log ในระบบ'},
+{c:'Quality Control', q:'เมื่อระบบ Reject ข่าว METAR/TAF/SIGMET/TCA/VAA/SWX ต้องทำอย่างไร?', a:'Operator ตรวจสอบ แก้ไขหรือติดตามตาม Correction Procedure หากเป็นความผิดพลาดในเนื้อหาข่าวให้ออกข่าวร้องขอผู้ผลิตข่าวแก้ไขผ่าน User Agent ทันที', ev:'เปิดข้อ 5.5.9 และหลักฐาน User Agent / Reject Log'},
+{c:'Quality Control', q:'สำหรับข่าว IWXXM ที่ Reject ต้องแก้ไขหรือร้องขอผู้ผลิตข่าวหรือไม่?', a:'ตามหมายเหตุใน QP ระบุว่าสำหรับข่าว IWXXM ไม่ต้องแก้ไขหรือร้องขอผู้ผลิตข่าวแต่อย่างใด', ev:'เปิดหมายเหตุในข้อ 5.5.9'},
+{c:'Quality Control', q:'ถ้าข่าวมาจากแหล่งที่ไม่ได้อยู่ใน ROBEX Scheme ต้องทำอย่างไร?', a:'ให้ OPMET Watch Supervisor พิจารณาและดำเนินการแจ้งผู้ส่งข่าวนั้นให้หยุดส่งข่าว', ev:'เปิดข้อ 5.5.3'},
+{c:'Quality Control', q:'WMO Abbreviated Heading ต้องตรวจองค์ประกอบอะไรบ้าง?', a:'TT, AA, ii, CCCC, YYGGgg และ BBB โดยต้องเป็นไปตามรูปแบบที่กำหนด เช่น CCCC เป็น ICAO location indicator 4 ตัวอักษร และ BBB ใช้กรณี delayed/corrected/amended ตามกฎ', ev:'เปิดตาราง WMO Abbreviated Heading ในข้อ 5.5'},
+{c:'Quality Control', q:'METAR/SPECI ต้องตรวจอะไรเป็นหลัก?', a:'Prefix เช่น METAR, METAR COR, SPECI, SPECI COR; Observation Time YYGGggZ ต้องถูกต้อง; และจบข้อความด้วยเครื่องหมาย =', ev:'เปิดตาราง METAR/SPECI checks'},
+{c:'Quality Control', q:'TAF ต้องตรวจอะไรเป็นหลัก?', a:'Prefix เช่น TAF, TAF COR, TAF AMD; Issue Time; Validity period; และ End-of-message = ถ้า TAF ไม่มี validity period ต้อง discard ตามข้อกำหนด', ev:'เปิดตาราง TAF checks'},
+{c:'Quality Control', q:'SIGMET ต้องตรวจ Content element ใดบ้าง?', a:'AHL, SIGMET Sequence No, Date/time group ที่แสดงช่วง validity และ additional checks ตามระบบ Software verification', ev:'เปิดข้อ SIGMET Quality Control และตาราง control methods'},
+{c:'Quality Control', q:'การรับข่าว METAR ของ Bangkok ROC ต้องตรวจรอบเวลาใด?', a:'ตรวจตาม ROBEX Handbook Appendix A เช่น Bulletin SAAE/SATH มี Bulletin Time HH+00 หรือ HH+30 และ Transmission Time HH+05 หรือ HH+35 ตามแต่ Bulletin', ev:'เปิดตาราง METAR Bulletin Name / Bulletin Time / Transmission Time'},
+{c:'Quality Control', q:'การรับข่าว TAF ของ Bangkok ROC ต้องตรวจรอบเวลาใด?', a:'ตรวจตาม ROBEX Handbook Appendix B เช่น TAF filing time 0500, 1100, 1700, 2300; cut-off 0535, 1135, 1735, 2335; start of validity 0600, 1200, 1800, 0000', ev:'เปิดตาราง TAF filing / Cut-off / Start of Validity'},
+
+{c:'Bulletin Compilation & Distribution', q:'การ Setup Bangkok METAR-Bulletins ต้องทำผ่านเมนูใด?', a:'ใช้ Menu ROBEX Collection และ METAR Collection Process โดยกำหนด WMO Heading, Bulletin Time, Static Data และ Member of Bulletin', ev:'เปิดข้อ 5.6.1'},
+{c:'Bulletin Compilation & Distribution', q:'การ Setup Bangkok TAF-Bulletins ต้องทำผ่านเมนูใด?', a:'ใช้ Menu ROBEX Collection และ TAF Collection Process โดยกำหนด WMO Heading, Bulletin Time, Static Data และ Member of Bulletin', ev:'เปิดข้อ 5.6.2'},
+{c:'Bulletin Compilation & Distribution', q:'Originator ของ Bangkok ROC ที่ใช้ส่งต่อข่าวคืออะไร?', a:'ระบุใน QP ว่า Originator = VTBBYPYX สำหรับการส่งต่อข่าวในนาม Bangkok ROC', ev:'เปิดข้อ 5.6.3'},
+{c:'Bulletin Compilation & Distribution', q:'Distribution List ต้องควบคุมอย่างไร?', a:'Watch Supervisor จัดทำและปรับปรุง OPMET Distribution (SD-AF.AN-SWI-05) ให้เป็นปัจจุบันทุกครั้งเมื่อมีการเปลี่ยนแปลงความต้องการหรือผลจากการประชุมที่เกี่ยวข้อง', ev:'เปิดข้อ 5.7.2 และเอกสาร SD-AF.AN-SWI-05 ล่าสุด'},
+{c:'Bulletin Compilation & Distribution', q:'เมื่อ Setup Distribution ใหม่ในระบบ ต้องทำอะไรเพื่อให้ระบบใช้ค่าใหม่?', a:'กำหนด Distribution ใน Menu Bulletin Distribution แล้ว Disable/Enable ระบบ AEROTHAI IWXXM OPMET System เพื่อให้ระบบนำค่าที่ตั้งใหม่ไปใช้', ev:'เปิดข้อ 5.7.3'},
+
+{c:'Change Management', q:'การเปลี่ยนแปลง ROBEX Bulletin ต้องแจ้งล่วงหน้าเท่าไร?', a:'ต้องแจ้ง Regional OPMET Centre และ NOC ที่เกี่ยวข้องล่วงหน้า 2 เดือน หรือ 2 รอบ AIRAC', ev:'เปิดข้อ 5.8.2'},
+{c:'Change Management', q:'การประกาศ METNO ผ่าน AFTN ต้องแจ้งก่อนติดตั้งกี่สัปดาห์?', a:'ต้องแจ้งผ่าน METNO message ก่อนการติดตั้ง 2 สัปดาห์ โดยส่งถึง Regional OPMET Centre ทุกแห่ง และ IROG ที่เกี่ยวข้อง', ev:'เปิดข้อ 5.8.4'},
+{c:'Change Management', q:'หากได้รับ METNO จาก ROC อื่น ต้องทำอย่างไร?', a:'ลงบันทึกใน FM-AF.AN-WI-01 และ FM-AF.AN-WI-06 ส่งให้ Watch Supervisor อนุมัติ แล้วจึง Setup ระบบตามความต้องการ', ev:'เปิดข้อ 5.8.6'},
+{c:'Change Management', q:'หากผู้มีส่วนได้ส่วนเสียขอเปลี่ยน Address Distribution ทาง SVC หรือโทรศัพท์ ต้องทำอย่างไร?', a:'ลง FM-AF.AN-WI-01 และ FM-AF.AN-WI-06 ส่งให้ Watch Supervisor อนุมัติ แล้วจึง Setup หลังอนุมัติ', ev:'เปิดข้อ 5.8.7'},
+{c:'Change Management', q:'ถ้าจะเปลี่ยน Hardware/Software หรือขั้นตอนดำเนินงาน ต้องขออนุมัติใคร?', a:'OPMET Operation Manager ต้องทำหนังสือขออนุมัติ ผศอ.บส. ก่อนเปลี่ยนแปลง Hardware/Software หรือขั้นตอนงานให้สอดคล้องกับข้อกำหนดที่เปลี่ยน', ev:'เปิดข้อ 5.8.9'},
+
+{c:'Release & NC', q:'การ Release บริการ Bangkok OPMET Bulletins ตรวจอย่างไร?', a:'Watch Supervisor ตรวจความถูกต้องของ Bangkok OPMET Bulletins ประเภท METAR ทุกวันเวลา 0100 UTC และ TAF ทุกวันเวลา 0600 UTC โดย Print ตรวจความครบถ้วนของแต่ละ aerodrome และลงชื่อรับรอง', ev:'เปิดข้อ 5.9.1 และสำเนาข่าวที่ลงชื่อ'},
+{c:'Release & NC', q:'ทำไมไม่ได้ตรวจทุกข่าวก่อนปล่อยบริการทุกครั้ง?', a:'QP ระบุว่าเนื่องจากระบบ OPMET และจำนวนข้อมูลข่าวอากาศมีจำนวนมากในแต่ละวัน จึงใช้วิธีกำหนดเวลาตรวจสอบแทน', ev:'เปิดหมายเหตุข้อ 5.9.1'},
+{c:'Release & NC', q:'ถ้าพบผลลัพธ์ที่ระบบผลิตไม่สอดคล้องกับข้อกำหนด ต้องทำอย่างไร?', a:'Operator แก้ไขทันทีตาม Correction Procedure ใน ROBEX Handbook ลงบันทึก FM-AF.AN-WI-01 และแจ้ง Watch Supervisor เฝ้าระวัง', ev:'เปิดข้อ 5.10.1-5.10.2'},
+{c:'Release & NC', q:'ถ้าความไม่สอดคล้องเกิดซ้ำ ต้องยกระดับอย่างไร?', a:'Watch Supervisor จัดทำรายงานให้ Operation Manager เพื่อประสานผู้พัฒนาระบบดำเนินการแก้ไขต่อไป', ev:'เปิดข้อ 5.10.2'},
+{c:'Release & NC', q:'ถ้าเกิด Bulletin NC ต้องทำ Root Cause Analysis อย่างไร?', a:'Operator บันทึก FM-AF.AN-NC-01 และรายงาน Watch Supervisor; Watch Supervisor วิเคราะห์สาเหตุเบื้องต้นและแก้ไขเบื้องต้น; Operation Manager ติดตามจนแก้เสร็จและนำเข้า Review Input', ev:'เปิดข้อ 5.10.3'},
+
+{c:'Monitoring', q:'Scheduled OPMET Data ที่ต้อง Monitoring คืออะไร?', a:'METAR/TAF จาก Thailand NOC, Vietnam NOC และ Tributary Station ตามคาบเวลาที่ ROBEX Handbook กำหนด', ev:'เปิดข้อ 5.11.1(1)'},
+{c:'Monitoring', q:'ถ้าไม่ได้รับ METAR/TAF ในคาบเวลาที่ต้องการ ต้องทำอย่างไร?', a:'Operator ร้องขอจาก Thailand NOC, Vietnam NOC หรือ Tributary Station โดยใช้ User Agent หรือโทรศัพท์ โดยไม่ต้องทำบันทึกเพิ่มเพราะสืบค้นได้จาก IWXXM OPMET System', ev:'เปิดข้อ 5.11.1(1)'},
+{c:'Monitoring', q:'การผลิต METAR/TAF Bangkok Bulletins ต้องบันทึกอะไรไว้ที่ไหน?', a:'Monitor METAR Bangkok Bulletins เวลา 0100 UTC และ TAF Bangkok Bulletins เวลา 0600 UTC แล้วบันทึกผลลง Notepad ประจำ OPMET position เพื่อการสืบค้น', ev:'เปิดข้อ 5.11.1(2)'},
+{c:'Monitoring', q:'การ Monitor METAR/TAF จาก ROC อื่นใน ASIA/PAC ต้องทำเมื่อไรและบันทึกที่ไหน?', a:'ทุกวันเวลา 0600 UTC สำหรับ METAR และ TAF ลงแบบฟอร์ม ROBEX Data Check List FM-AF.AN-WI-04', ev:'เปิดข้อ 5.11.1(3)'},
+{c:'Monitoring', q:'การ Monitor METAR/TAF จาก Middle East และ Africa ต้องทำเมื่อไรและบันทึกที่ไหน?', a:'ทุกวันเวลา 1200 UTC สำหรับ METAR และ TAF ลงแบบฟอร์ม ROBEX Data Check List FM-AF.AN-WI-04', ev:'เปิดข้อ 5.11.1(4)'},
+{c:'Monitoring', q:'การ Monitor SIGMET ต้องรายงานภายในกี่สัปดาห์?', a:'Watch Supervisor Monitor ตามคาบเวลาที่ ICAO กำหนด และนำส่งรายงานให้ SIGMET Focal Point (Singapore & Tokyo) ภายในไม่เกิน 2 สัปดาห์หลังวันทำ Monitoring', ev:'เปิดข้อ 5.11.2'},
+{c:'Monitoring', q:'การ Monitor RQM/RQX ตรวจอะไร?', a:'ตรวจว่าระบบตอบกลับด้วยข้อมูลที่เป็นปัจจุบันและครบถ้วนหรือไม่ ถ้าไม่ครบให้ร้องขอจาก RODB อื่นหรือ Data Originator และบันทึก Request-Reply Record FM-AF.AN-WI-05', ev:'เปิดข้อ 5.11.3'},
+{c:'Monitoring', q:'ผล Monitoring รายเดือนต้องส่งเมื่อไร?', a:'Watch Supervisor รวบรวมผล Monitoring ของเดือนที่ผ่านมา ส่ง Operation Manager ทุกวันที่ 1 ของทุกเดือน เพื่อวิเคราะห์ Availability Index และกำหนดแนวทางแก้ไข', ev:'เปิดข้อ 5.11.5'},
+
+{c:'Risk Management', q:'ถ้า OPMET System failure ต้องทำอย่างไรเป็นลำดับ?', a:'Operator แจ้งช่าง วข.บว. ผ่าน Supervisor Engineer ทันที; หากกระทบการผลิตคาบถัดไปให้ออก SVC แจ้ง all concerned; ผลิต/แจกจ่ายแบบ Manual ผ่าน User Agent; บันทึก FM-AF.AN-WI-02 และ FM-AF.AN-WI-01; แจ้ง Watch Supervisor ตรวจสอบ', ev:'เปิดข้อ 5.12.1'},
+{c:'Risk Management', q:'กรณีต้องใช้ระบบสำรองฉุกเฉิน ต้องทำอย่างไร?', a:'Watch Supervisor รายงาน Station Manager และผู้อำนวยการศูนย์เพื่อพิจารณาใช้ระบบสำรองที่สนามบินสุวรรณภูมิ แล้วปฏิบัติตามแผนสำรองฉุกเฉินของศูนย์', ev:'เปิดหัวข้อแผนสำรองฉุกเฉินในข้อ 5.12.1'},
+{c:'Risk Management', q:'ถ้า Software ประมวลผลผิดพลาด ต้องทำอย่างไร?', a:'Operator แจ้งช่างทันทีพร้อมรายละเอียดความผิดพลาด หากผลิต Bulletin ถูกต้องไม่ได้ในคาบถัดไป ให้ออก SVC แจ้ง all concerned, ดำเนินการ Manual ผ่าน User Agent, บันทึก FM-AF.AN-WI-02 และ FM-AF.AN-WI-01', ev:'เปิดข้อ 5.12.2'},
+{c:'Risk Management', q:'ถ้าช่องทางรับข่าวจาก AMHS ขัดข้อง ต้องทำอย่างไร?', a:'Operator แจ้งช่างผ่าน Supervisor Engineer ตรวจสอบ/แก้ไขทันที หากนานและกระทบคาบถัดไปให้ดำเนินการเปลี่ยนช่องสัญญาณ ผลิตแบบ Manual และบันทึกเหตุการณ์', ev:'เปิดข้อ 5.12.3'},
+{c:'Risk Management', q:'ถ้าไม่ได้รับข่าวจาก Data Originator เพราะผู้ผลิตข่าว ต้องทำอย่างไร?', a:'ROBEX Operator ติดตาม ร้องขอ หรือเรียกทวนข้อมูล โดยติดต่อผู้ผลิตข่าวทางโทรศัพท์ หรือออก SVC', ev:'เปิดข้อ 5.12.4'},
+
+{c:'Statistics / Review / KPI', q:'สถิติประจำวันต้องตรวจอะไร?', a:'Watch Supervisor ตรวจการบันทึกปริมาณ METAR/TAF ของแต่ละสถานีจาก Menu Checklist Report ทุกสิ้นวัน หากพบผิดปกติแจ้ง Operation Manager', ev:'เปิดข้อ 5.13.1'},
+{c:'Statistics / Review / KPI', q:'สถิติประจำเดือนต้องทำอะไร?', a:'Watch Supervisor ตรวจและรวบรวมปริมาณ METAR/TAF จาก Checklist Report และ FM-AF.AN-WI-04 ส่ง Operation Manager; Operation Manager วิเคราะห์ผลและรายงานผู้เกี่ยวข้อง', ev:'เปิดข้อ 5.13.3-5.13.6'},
+{c:'Statistics / Review / KPI', q:'Performance Index ของ 5 RODB คำนวณอะไร?', a:'คำนวณ Availability, Regularity และ Compliance ตามคาบเวลาที่ ICAO กำหนด โดยใช้ข้อมูลเดือนธันวาคมและมกราคมของปีถัดไป', ev:'เปิดข้อ 5.13.7 และภาคผนวกตัวชี้วัด'},
+{c:'Statistics / Review / KPI', q:'สถิติ Reject แบบเฉพาะกิจต้องเก็บเมื่อไร?', a:'OPMET Office เก็บข้อมูลสถิติการ Reject รอบ 1 สัปดาห์ ในสัปดาห์ที่ 4 ของเดือนมีนาคม และสัปดาห์ที่ 4 ของเดือนกันยายน', ev:'เปิดข้อ 5.13.8'},
+{c:'Statistics / Review / KPI', q:'Review Input ต้องส่งอย่างไร?', a:'Watch Supervisor ส่งรายงาน NC ประจำวันถ้ามีและรวบรวมรายงานตามคาบเวลาให้ Operation Manager; Operation Manager จัดทำ Review Input ส่ง DCC/DC', ev:'เปิดข้อ 5.14'},
+{c:'Statistics / Review / KPI', q:'ในการทบทวนระบบบริหารคุณภาพ ต้องทบทวนเรื่องใดบ้าง?', a:'บริบทภายใน/ภายนอก ผู้มีส่วนได้ส่วนเสีย Scope กระบวนการ ความเสี่ยง/โอกาส วัตถุประสงค์คุณภาพ ทรัพยากร ความสามารถ/ความตระหนัก การสื่อสาร เอกสารสารสนเทศ และแผนควบคุมการดำเนินงาน', ev:'เปิดข้อ 5.15.1-5.15.9'},
+{c:'Statistics / Review / KPI', q:'ถ้า Auditor ขอเอกสารอ้างอิงหลักของกระบวนการนี้ ควรเปิดอะไร?', a:'Quality Manual, FM-AF.AN-WI-01, FM-AF.AN-WI-02, FM-AF.AN-WI-04, FM-AF.AN-WI-05, FM-AF.AN-WI-06, FM-AF.AN-NC-01, ROBEX Handbook, SIGMET Guide, OPMET Distribution, LOA, คู่มือ อต./บวท., Emergency Plan และ ICAO Annex 3', ev:'เปิดหัวข้อ Reference Document / Form / Record'}
+];
+const cats=[...new Set(data.map(x=>x.c))]; const cat=document.getElementById('cat'); cats.forEach(c=>{let o=document.createElement('option');o.value=c;o.textContent=c;cat.appendChild(o)});
+function render(){const list=document.getElementById('list'); const s=document.getElementById('search').value.toLowerCase(); const c=cat.value; list.innerHTML=''; data.forEach((x,i)=>{const txt=(x.q+' '+x.a+' '+x.ev+' '+x.c).toLowerCase(); if((c==='all'||x.c===c)&&(!s||txt.includes(s))){const el=document.createElement('section'); el.className='qcard'; el.dataset.cat=x.c; el.innerHTML=`<div class="qhead"><div class="num">Q${String(i+1).padStart(2,'0')}</div><div><div class="qtext">${x.q}</div><div class="meta">หมวด: ${x.c}</div></div><button class="toggle" onclick="this.closest('.qcard').classList.toggle('open')">ดูคำตอบ</button></div><div class="answer"><div class="ansbox"><b>คำตอบตัวอย่าง:</b><br>${x.a}</div><div class="evidence"><b>หลักฐานที่ควรเปิดให้ดู:</b><br>${x.ev}</div></div>`; list.appendChild(el)}})}
+function openAll(){document.querySelectorAll('.qcard').forEach(e=>e.classList.add('open'))} function closeAll(){document.querySelectorAll('.qcard').forEach(e=>e.classList.remove('open'))}
+document.getElementById('search').addEventListener('input',render); cat.addEventListener('change',render); render();
+</script>
+</body></html>
